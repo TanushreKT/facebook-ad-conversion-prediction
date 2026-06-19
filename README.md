@@ -70,8 +70,8 @@ Models:    Naive Bayes, Balanced Random Forest (ntree=3000)
 ## Files
 | File | Description |
 |------|-------------|
-| `MRE_Final_Project_Code_Vedha_Tanushre.R` | Complete R script |
-| `MRE_PROJECT_Vedha_Tanushre.pptx` | Presentation deck |
+| `MRE_Final_Project_Code` | Complete R script |
+| `MRE_ Final Project PPT` | Presentation deck |
 
 ---
 
